@@ -1,0 +1,85 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="News10NBC" tvg-name="News10NBC WHEC Rochester NY" group-title="News",News10NBC WHEC (Rochester, NY)
+https://stirr.com/live/9015/news10nbc-whec-rochester-ny
+#EXTINF:-1 tvg-id="5NEWSKSTP" tvg-name="5NEWS KSTP Minneapolis-St. Paul" group-title="News",5NEWS KSTP (Minneapolis-St. Paul, MN)
+https://stirr.com/live/9033/abc-5-kstp-minneapolis-st-paul-mn
+#EXTINF:-1 tvg-id="ABC13WLOS" tvg-name="ABC 13 WLOS Asheville NC" group-title="News",ABC 13 WLOS (Asheville, NC)
+https://stirr.com/live/6501/abc-13-news-wlos-asheville-nc
+#EXTINF:-1 tvg-id="Fox45WBFF" tvg-name="Fox45 WBFF Baltimore" group-title="News",Fox45 WBFF (Baltimore, MD)
+https://stirr.com/live/6489/fox45-wbff-baltimore
+#EXTINF:-1 tvg-id="Fox9WTOV" tvg-name="Fox 9 WTOV Steubenville OH" group-title="News",Fox 9 WTOV (Steubenville, OH)
+https://stirr.com/live/6531/fox-9-wtov-steubenville-oh
+#EXTINF:-1 tvg-id="Fox26KMPH" tvg-name="Fox 26 KMPH Fresno CA" group-title="News",Fox 26 KMPH (Fresno, CA)
+https://stirr.com/live/6515/fox-26-kmph-fresno-ca
+#EXTINF:-1 tvg-id="10NBCWJAR" tvg-name="10 NBC WJAR Providence RI" group-title="News",10 NBC WJAR (Providence, RI)
+https://stirr.com/live/6513/10-nbc-wjar-providence-ri
+#EXTINF:-1 tvg-id="Fox11WLUK" tvg-name="Fox 11 WLUK Green Bay WI" group-title="News",Fox 11 WLUK (Green Bay, WI)
+https://stirr.com/live/6519/fox-11-wluk-green-bay-wi
+#EXTINF:-1 tvg-id="CBS12WPEC" tvg-name="CBS 12 WPEC West Palm Beach FL" group-title="News",CBS 12 WPEC (West Palm Beach, FL)
+https://stirr.com/live/6503/cbs-12-wpec-west-palm-beach-fl
+#EXTINF:-1 tvg-id="6NewsWJAC" tvg-name="6 News NBC WJAC Johnstown PA" group-title="News",6 News NBC WJAC (Johnstown, PA)
+https://stirr.com/live/6529/6-news-nbc-wjac-johnstown-pa
+#EXTINF:-1 tvg-id="News4WOAI" tvg-name="News 4 WOAI San Antonio TX" group-title="News",News 4 WOAI (San Antonio, TX)
+https://stirr.com/live/6493/news-4-woai-san-antonio-tx
+#EXTINF:-1 tvg-id="KSLTV5" tvg-name="KSL TV 5 Salt Lake City UT" group-title="News",KSL TV 5 (Salt Lake City, UT)
+https://stirr.com/live/6535/ksl-tv-5-salt-lake-city-ut
+#EXTINF:-1 tvg-id="WPDE15ABC" tvg-name="WPDE 15 ABC Myrtle Beach FL" group-title="News",WPDE 15 ABC (Myrtle Beach, FL)
+https://stirr.com/live/6527/wpde-15-abc-myrtle-beach-fl
+#EXTINF:-1 tvg-id="WSBT22CBS" tvg-name="WSBT 22 CBS South Bend IN" group-title="News",WSBT 22 CBS (South Bend, IN)
+https://stirr.com/live/6525/wsbt-22-cbs-south-bend-in
+#EXTINF:-1 tvg-id="CBS4KDBC" tvg-name="CBS 4 News KDBC El Paso TX" group-title="News",CBS 4 News KDBC (El Paso, TX)
+https://stirr.com/live/6523/cbs-4-news-kdbc-el-paso-tx
+#EXTINF:-1 tvg-id="ABCNews4WCIV" tvg-name="ABC News 4 WCIV Charleston SC" group-title="News",ABC News 4 WCIV (Charleston, SC)
+https://stirr.com/live/6521/abc-news-4-wciv-charleston-sc
+#EXTINF:-1 tvg-id="News22WKEF" tvg-name="News 22 ABC WKEF Dayton OH" group-title="News",News 22 ABC WKEF (Dayton, OH)
+https://stirr.com/live/6517/news-22-abc-wkef-dayton-oh
+#EXTINF:-1 tvg-id="Fox25KOKH" tvg-name="Fox 25 KOKH Oklahoma City OK" group-title="News",Fox 25 KOKH (Oklahoma City, OK)
+https://stirr.com/live/6511/fox-25-kokh-oklahoma-city-ok
+#EXTINF:-1 tvg-id="CBS21WHP" tvg-name="CBS 21 News WHP Harrisburg PA" group-title="News",CBS 21 News WHP (Harrisburg, PA)
+https://stirr.com/live/6509/cbs-21-news-whp-harrisburg-pa
+#EXTINF:-1 tvg-id="NewsChannel3WWMT" tvg-name="News Channel 3 CBS WWMT Grand Rapids MI" group-title="News",News Channel 3 CBS WWMT (Grand Rapids, MI)
+https://stirr.com/live/6507/news-channel-3-cbs-wwmt-grand-rapids-mi
+#EXTINF:-1 tvg-id="News3KSNV" tvg-name="News 3 NBC KSNV Las Vegas NV" group-title="News",News 3 NBC KSNV (Las Vegas, NV)
+https://stirr.com/live/6505/news-3-nbc-ksnv-las-vegas-nv
+#EXTINF:-1 tvg-id="Local12WKRC" tvg-name="Local 12 WKRC Cincinnati OH" group-title="News",Local 12 WKRC (Cincinnati, OH)
+https://stirr.com/live/6499/local-12-wkrc-cincinnati-oh
+#EXTINF:-1 tvg-id="CBSAustinKEYE" tvg-name="CBS Austin KEYE Austin TX" group-title="News",CBS Austin KEYE (Austin, TX)
+https://stirr.com/live/6497/cbs-austin-keye-austin-tx
+#EXTINF:-1 tvg-id="ABC6WSYX" tvg-name="ABC 6 WSYX Columbus OH" group-title="News",ABC 6 WSYX (Columbus, OH)
+https://stirr.com/live/6495/abc-6-wsyx-columbus-oh
+#EXTINF:-1 tvg-id="CBS2KUTV" tvg-name="CBS News 2 KUTV Salt Lake City UT" group-title="News",CBS News 2 KUTV (Salt Lake City, UT)
+https://stirr.com/live/6491/cbs-2-news-kutv-salt-lake-city-ut
+#EXTINF:-1 tvg-id="KATU2ABC" tvg-name="KATU 2 ABC Portland OR" group-title="News",KATU 2 ABC (Portland, OR)
+https://stirr.com/live/6487/katu-2-abc-portland-or
+#EXTINF:-1 tvg-id="KOMONews4" tvg-name="KOMO News 4 ABC Seattle WA" group-title="News",KOMO News 4 ABC (Seattle, WA)
+https://stirr.com/live/6485/komo-news-4-abc-seattle-wa
+#EXTINF:-1 tvg-id="ABC7WJLA" tvg-name="ABC 7 WJLA Washington DC" group-title="News",ABC 7 WJLA (Washington, DC)
+https://stirr.com/live/6483/abc-7-wjla-washington-dc
+#EXTINF:-1 tvg-id="ABC6KAAL" tvg-name="ABC 6 News KAAL Minnesota and Iowa" group-title="News",ABC 6 News KAAL (Minnesota & Iowa)
+https://stirr.com/live/6481/abc-6-news-kaal-minnesota-and-iowa
+#EXTINF:-1 tvg-id="WDIO" tvg-name="WDIO ABC News Duluth MN" group-title="News",WDIO ABC News (Duluth, MN)
+https://stirr.com/live/6479/wdio-abc-news-duluth-mn
+#EXTINF:-1 tvg-id="NewsChannel13WNYT" tvg-name="NewsChannel 13 WNYT Albany NY" group-title="News",NewsChannel 13 WNYT (Albany, NY)
+https://stirr.com/live/6475/newschannel-13-wnyt-albany-ny
+#EXTINF:-1 tvg-id="KOB4" tvg-name="KOB 4 Albuquerque NM" group-title="News",KOB 4 (Albuquerque, NM)
+https://stirr.com/live/6473/kob-4-albuquerque-nm
+#EXTINF:-1 tvg-id="News9KWTV" tvg-name="News 9 KWTV Oklahoma City OK" group-title="News",News 9 KWTV (Oklahoma City, OK)
+https://stirr.com/live/6467/news-9-kwtv-oklahoma-city-ok
+#EXTINF:-1 tvg-id="NewsOn6KOTV" tvg-name="News On 6 KOTV Tulsa OK" group-title="News",News On 6 KOTV (Tulsa, OK)
+https://stirr.com/live/6465/news-on-6-kotv-tulsa-ok
+#EXTINF:-1 tvg-id="FoxWeather" tvg-name="Fox Weather" group-title="News",Fox Weather
+https://pluto.tv/live-tv/640a68880e884c0009979cc2
+#EXTINF:-1 tvg-id="ABCNewsLive" tvg-name="ABC News Live" group-title="News",ABC News Live
+https://pluto.tv/live-tv/6508be683a0d700008c534e4
+#EXTINF:-1 tvg-id="CNNHeadlines" tvg-name="CNN Headlines" group-title="News",CNN Headlines
+https://pluto.tv/live-tv/5421f71da6af422839419cb3
+#EXTINF:-1 tvg-id="LiveNowFromFox" tvg-name="Live Now From Fox" group-title="News",Live Now From Fox
+https://pluto.tv/live-tv/63d025db4e83e700086eaa96
+#EXTINF:-1 tvg-id="NBCNewsNow" tvg-name="NBC News Now" group-title="News",NBC News Now
+https://pluto.tv/live-tv/5df97894467dfa00091c873c
+#EXTINF:-1 tvg-id="WeatherNation" tvg-name="WeatherNation" group-title="News",WeatherNation
+https://pluto.tv/live-tv/5bdce04659ee03633e758130
+#EXTINF:-1 tvg-id="ScrippsNews" tvg-name="Scripps News" group-title="News",Scripps News
+https://pluto.tv/live-tv/5459795fc9f133a519bc0bef
+#EXTINF:-1 tvg-id="Newsmax" tvg-name="Newsmax" group-title="News",Newsmax
+https://pluto.tv/live-tv/55b179af994403942f3061d6
